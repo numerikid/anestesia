@@ -1,0 +1,12 @@
+ANESTESIA — DIGITAL STORY STUDIO
+Panduan singkat
+
+1. Buka file HTML di browser modern (Chrome, Edge, Safari). Tidak perlu internet/API key untuk menggunakan editor setelah file tersedia. Jika HP menampilkan HTML sebagai teks atau tidak mendukung unduhan lokal, gunakan paket hosting ini.
+2. Untuk Netlify: ekstrak ZIP ke folder. Upload folder yang berisi index.html melalui Netlify Drop (app.netlify.com/drop). Aplikasi bersifat statis, tidak menggunakan server atau database. URL dibuat oleh Netlify setelah upload. Jangan unggah data proyek pribadi ke repository publik.
+3. Pilih template, isi nama tokoh/POV, era, waktu, ukuran, dan tema. Contoh tiap template tersedia melalui Isi contoh template.
+4. Naskah chat: Nama | jam | isi. Gunakan nama singkat karakter, contoh Alastra | 19.00 | pak. Untuk baris baru dalam satu pesan ketik \n.
+5. Foto karakter: bagian Database karakter. Gunakan foto fiktif/berizin. Media 1 untuk lampiran/post/peserta video pertama. Media 2 untuk wallpaper/peserta kedua.
+6. Gunakan Tambah slide, Duplikat, Naik/Turun; Pecah otomatis jika isi panjang. Ekspor semua menghasilkan ZIP PNG bernomor dan project.json. Contoh 25 slide tersedia pada tombol Contoh 25 slide.
+7. Simpan JSON sebagai cadangan. Buka JSON untuk melanjutkan. Penyimpanan lokal browser bergantung pada izin dan kuota browser; tidak tersinkron antarperangkat.
+8. Untuk cetak gunakan Novel 3:4 dan Hitam putih. Format PNG 1500 x 2000 sesuai kebutuhan banyak layout, cek ukuran cetak/ketentuan penerbit.
+9. Semua template adalah mockup fiksi, bukan screenshot identik versi aplikasi tertentu. Panggilan/voice note tidak aktif dan tidak dapat diputar. Penanda AU fiksi tetap tercetak.
